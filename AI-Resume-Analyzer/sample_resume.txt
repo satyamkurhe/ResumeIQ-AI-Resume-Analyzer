@@ -1,0 +1,3 @@
+Sample Candidate
+Python Flask React MongoDB SQL Git
+Built a web application with REST APIs.
